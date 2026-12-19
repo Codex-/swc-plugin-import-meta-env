@@ -1122,9 +1122,9 @@ dependencies = [
 
 [[package]]
 name = "swc_core"
-version = "86.0.2"
+version = "87.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c6897b58b55cc3069b74208a54400236ebe3db017bf1aec91bb4846e061e369"
+checksum = "6101563e657ea3c9e162a72da3b667edab3a17602ca3e57e35658e11585a357d"
 dependencies = [
  "swc_allocator",
  "swc_atoms",
@@ -1226,9 +1226,9 @@ dependencies = [
 
 [[package]]
 name = "swc_ecma_transforms_base"
-version = "52.0.4"
+version = "52.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "791a21270a38f42dd567901f6525eea52e39d2703446894a7f58238327288526"
+checksum = "b9f7a1a4cd799f6bcdb8dece90c60b7d5031526c119b82fb6c934b1ed5e5c896"
 dependencies = [
  "better_scoped_tls",
  "indexmap",
