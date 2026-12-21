@@ -1122,9 +1122,9 @@ dependencies = [
 
 [[package]]
 name = "swc_core"
-version = "87.0.2"
+version = "88.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6101563e657ea3c9e162a72da3b667edab3a17602ca3e57e35658e11585a357d"
+checksum = "70de2c07866b24b09087c3da4435830c3f4dc66ff615dcc0bb4a533aa3bf7c69"
 dependencies = [
  "swc_allocator",
  "swc_atoms",
